@@ -1,4 +1,4 @@
 brand,total_comments,identity_index_pct,dupe_resistance_pct,rationalization_rate_pct
-lululemon,17,11.8,0.0,0.0
-stanleycups,20,25.0,100.0,0.0
+lululemon,20,25.0,0.0,5.0
+stanleycups,20,55.0,100.0,0.0
 dupes,8,0.0,0.0,0.0
